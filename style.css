@@ -1,0 +1,215 @@
+body {
+  background-color: rgb(241, 241, 241);
+}
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.logo {
+  display: flex;
+  justify-self: center;
+  margin: 55px 0px;
+}
+header ul {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+ul li {
+  list-style: none;
+}
+header ul li a {
+  text-decoration: none;
+  color: black;
+  text-transform: uppercase;
+  padding: 18px 30px;
+  background-color: white;
+  margin: 0px 10px;
+  border-radius: 4px;
+  border: solid transparent 3px;
+}
+header ul li a:hover {
+  border-color: red;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 430px 430px;
+  justify-content: center;
+}
+.main-bicicleta img {
+  width: 430px;
+}
+.main-textoprincipal {
+  background-color: rgb(255, 255, 255);
+  direction: rtl;
+  padding: 25px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.main-textoprincipal .content h2 {
+  margin: 10px 0px;
+}
+.content h2 {
+  font-size: 30px;
+}
+.content p {
+  font-size: 18px;
+}
+.content a {
+  text-decoration: none;
+  padding: 15px 28px;
+  color: white;
+  background-color: rgb(255, 70, 70);
+  display: inline-block;
+  border-radius: 5px;
+  text-transform: uppercase;
+  margin-top: 20px;
+}
+.content a:hover {
+   background-color: rgb(197, 27, 27);
+}
+.main-vantagens {
+  background-color: white;
+}
+.conteudo-vantagens {
+  display: grid;
+  grid-template-columns:30px 1fr;
+  gap: 15px;
+  padding: 10px 20px;
+}
+.conteudo-vantagens:hover {
+  border-left: solid 4px red ;
+}
+
+.contentliv {
+  padding: 40px;
+  background-color: white;
+}
+.main-vantagens li:nth-child(odd){
+background-color: rgb(241, 241, 241);;
+}
+.conteudo-vantagens p {
+  grid-column: 2 / 3;
+  font-size: 19px;
+  margin: 5px 0px;
+}
+.conteudo-vantagens img {
+  justify-self: center;
+}
+.conteudo-vantagens h3 {
+  align-self: flex-end;
+  margin-top: 5px;
+}
+.detalhe {
+  direction: rtl;
+  padding-right: 20px;
+  background-image: url(./img/onda.svg);
+  height: 200px;
+  display: flex;
+  align-items: center;
+}
+.detalhe span {
+  font-size: 60px;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: rgb(175, 175, 175);
+}
+.main-vantagensdetalhe{
+  display: flex;
+  align-items: center;
+}
+.main-textoprincipal h2::before {
+  display: block;
+  content:'';
+  position: absolute;
+  top: 30px;
+  left: 400px;
+  width: 60px;
+  height: 5px;
+  background-color: rgb(255, 49, 49);
+}
+footer {
+  margin-top: 80px;
+  height: 60px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.aindantemjs {
+  width: 35px;
+  height: 35px;
+  border-radius: 20%;
+  background-color: rgb(116, 116, 116);
+  position: absolute;
+  right: 20px;
+  display: none;
+}
+@media (max-width: 1000px) {
+  main {
+    grid-template-columns: 1fr 2fr;
+  }
+
+  .main-vantagensdetalhe {
+    padding-left: 30px;
+  }
+  .main-bicicleta, .main-textoprincipal {
+    grid-column: -1 / 1;
+  }
+  .main-textoprincipal {
+    direction: ltr;
+  }
+  .main-textoprincipal h2::before {
+    display: none;
+  }
+  .main-bicicleta img {
+    width: 100vw;
+  }
+}
+@media (max-width:800px) {
+   .main-vantagensdetalhe {
+    display: none;
+  }
+   main {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width:630px) {
+.contentmedia {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 40px 0px;
+}
+.logo {
+  display: flex;
+  margin: 0px;
+  margin-left: 10px;
+}
+.mediasumir {
+  display: none;
+}
+.aindantemjs {
+  display: block;
+}
+}
+@media (max-width:470px) {
+  .contentliv {
+    padding: 0px;
+  }
+}
+@media (max-width:360px) {
+.main-bicicleta img {
+  display: none;
+}
+.main-textoprincipal {
+  margin-bottom: 20px;
+}
+}
+
+
+
